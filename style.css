@@ -1,0 +1,25 @@
+/* 1. Center everything on the page */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1a1a1a; /* Dark background */
+    font-family: Arial, sans-serif;
+}
+
+/* 2. Clock container */
+.clock-container {
+    background: #333; /* Dark gray box */
+    padding: 40px 60px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* 3. Clock text style */
+#clock {
+    color: #00ff99;       /* Neon green */
+    font-size: 60px;      /* Big text */
+    letter-spacing: 3px;  /* Space between digits */
+}
